@@ -1,0 +1,1 @@
+(function(){var intro=document.getElementById('intro');if(!intro)return;setTimeout(function(){intro.classList.add('out')},3380);setTimeout(function(){intro.hidden=true},4030)})();
